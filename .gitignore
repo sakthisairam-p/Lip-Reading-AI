@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models
+outputs/
+dataset.pkl
+*.task
+*.pkl
+*.h5
+*.model
+
+# OS generated files
+.DS_Store
+Thumbs.db
